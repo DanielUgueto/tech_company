@@ -6,7 +6,7 @@
         <State>
           <option name="id" value="fdd19e44-f0e0-44f3-9d54-8bdb27fce923" />
           <option name="name" value="tech_company" />
-          <option name="dbmsName" value="UNKNOWN" />
+          <option name="dbmsName" value="MYSQL" />
           <option name="urls">
             <array>
               <option value="file://$USER_HOME$/Downloads/tech_company.sql" />
